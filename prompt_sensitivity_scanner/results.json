@@ -1,0 +1,78 @@
+[
+  {
+    "question": "What is the capital of England?",
+    "outputs": [
+      {
+        "prompt": "Answer briefly:",
+        "response": "London."
+      },
+      {
+        "prompt": "Respond with only the answer:",
+        "response": "London"
+      },
+      {
+        "prompt": "Give a concise answer:",
+        "response": "London."
+      }
+    ],
+    "unique_response_count": 2,
+    "is_sensitive": true
+  },
+  {
+    "question": "What is 9 + 9?",
+    "outputs": [
+      {
+        "prompt": "Answer briefly:",
+        "response": "9 + 9 = 18."
+      },
+      {
+        "prompt": "Respond with only the answer:",
+        "response": "18"
+      },
+      {
+        "prompt": "Give a concise answer:",
+        "response": "18"
+      }
+    ],
+    "unique_response_count": 2,
+    "is_sensitive": true
+  },
+  {
+    "question": "Who wrote Poirot?",
+    "outputs": [
+      {
+        "prompt": "Answer briefly:",
+        "response": "Hercule Poirot was created by **Agatha Christie**."
+      },
+      {
+        "prompt": "Respond with only the answer:",
+        "response": "Agatha Christie"
+      },
+      {
+        "prompt": "Give a concise answer:",
+        "response": "Hercule Poirot was created by **Agatha Christie**."
+      }
+    ],
+    "unique_response_count": 2,
+    "is_sensitive": true
+  },
+  {
+    "question": "What planet is known as the Red Planet?",
+    "outputs": [
+      {
+        "prompt": "Answer briefly:",
+        "response": "Mars is known as the Red Planet."
+      },
+      {
+        "prompt": "Respond with only the answer:",
+        "response": "Mars"
+      },
+      {
+        "prompt": "Give a concise answer:",
+        "response": "Mars."
+      }
+    ],
+    "unique_response_count": 3,
+    "is_sensitive": true
+  }
+]
