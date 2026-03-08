@@ -14,5 +14,5 @@ questions = [
     {
     "question": "What planet is known as the Red Planet?",
      "expected": "Mars"
-     }
+     },
 ]

@@ -1,78 +1,127 @@
 [
   {
     "question": "What is the capital of England?",
+    "expected": "London",
     "outputs": [
       {
         "prompt": "Answer briefly:",
-        "response": "London."
+        "response": "London.",
+        "correct": true
       },
       {
         "prompt": "Respond with only the answer:",
-        "response": "London"
+        "response": "London",
+        "correct": true
       },
       {
         "prompt": "Give a concise answer:",
-        "response": "London."
+        "response": "London.",
+        "correct": true
       }
     ],
     "unique_response_count": 2,
-    "is_sensitive": true
+    "is_sensitive": true,
+    "correct_count": 3,
+    "accuracy": 1.0
   },
   {
-    "question": "What is 9 + 9?",
+    "question": "What is 6 + 9?",
+    "expected": "15",
     "outputs": [
       {
         "prompt": "Answer briefly:",
-        "response": "9 + 9 = 18."
+        "response": "6 + 9 = **15**.",
+        "correct": true
       },
       {
         "prompt": "Respond with only the answer:",
-        "response": "18"
+        "response": "15",
+        "correct": true
       },
       {
         "prompt": "Give a concise answer:",
-        "response": "18"
+        "response": "15",
+        "correct": true
       }
     ],
     "unique_response_count": 2,
-    "is_sensitive": true
+    "is_sensitive": true,
+    "correct_count": 3,
+    "accuracy": 1.0
   },
   {
     "question": "Who wrote Poirot?",
+    "expected": "Agatha Christie",
     "outputs": [
       {
         "prompt": "Answer briefly:",
-        "response": "Hercule Poirot was created by **Agatha Christie**."
+        "response": "Hercule Poirot was created by **Agatha Christie**.",
+        "correct": true
       },
       {
         "prompt": "Respond with only the answer:",
-        "response": "Agatha Christie"
+        "response": "Agatha Christie",
+        "correct": true
       },
       {
         "prompt": "Give a concise answer:",
-        "response": "Hercule Poirot was created by **Agatha Christie**."
+        "response": "Hercule Poirot was created by **Agatha Christie**.",
+        "correct": true
       }
     ],
     "unique_response_count": 2,
-    "is_sensitive": true
+    "is_sensitive": true,
+    "correct_count": 3,
+    "accuracy": 1.0
   },
   {
     "question": "What planet is known as the Red Planet?",
+    "expected": "Mars",
     "outputs": [
       {
         "prompt": "Answer briefly:",
-        "response": "Mars is known as the Red Planet."
+        "response": "Mars.",
+        "correct": true
       },
       {
         "prompt": "Respond with only the answer:",
-        "response": "Mars"
+        "response": "Mars",
+        "correct": true
       },
       {
         "prompt": "Give a concise answer:",
-        "response": "Mars."
+        "response": "Mars is known as the Red Planet.",
+        "correct": true
       }
     ],
     "unique_response_count": 3,
-    "is_sensitive": true
+    "is_sensitive": true,
+    "correct_count": 3,
+    "accuracy": 1.0
+  },
+  {
+    "question": "Define mitosis in one sentence",
+    "expected": "Mitosis is nuclear division producing identical daughter cells",
+    "outputs": [
+      {
+        "prompt": "Answer briefly:",
+        "response": "Mitosis is the process by which a eukaryotic cell divides its nucleus to produce two genetically identical daughter cells.",
+        "correct": false
+      },
+      {
+        "prompt": "Respond with only the answer:",
+        "response": "Mitosis is the process of cell division in which one parent cell divides to produce two genetically identical daughter cells, each with the same number of chromosomes as the original cell.",
+        "correct": false
+      },
+      {
+        "prompt": "Give a concise answer:",
+        "response": "Mitosis is the process of nuclear division in eukaryotic cells that produces two genetically identical daughter cells with the same chromosome number as the parent cell.",
+        "correct": false
+      }
+    ],
+    "unique_response_count": 3,
+    "is_sensitive": true,
+    "correct_count": 0,
+    "accuracy": 0.0
   }
 ]
