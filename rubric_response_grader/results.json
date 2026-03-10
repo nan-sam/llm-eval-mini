@@ -1,0 +1,62 @@
+[
+  {
+    "prompt": "Explain photosynthesis in one sentence.",
+    "response": "Photosynthesis is the process by which plants, algae, and some bacteria use sunlight to convert carbon dioxide and water into sugars (chemical energy), releasing oxygen as a byproduct.",
+    "keywords": [
+      "plant",
+      "sunlight",
+      "energy"
+    ],
+    "score": 3,
+    "max_score": 3,
+    "accuracy": 1.0
+  },
+  {
+    "prompt": "Define mitosis in one sentence",
+    "response": "Mitosis is the process of cell division in which a single cell\u2019s nucleus divides to produce two genetically identical daughter cells.",
+    "keywords": [
+      "cell",
+      "division",
+      "daughter"
+    ],
+    "score": 3,
+    "max_score": 3,
+    "accuracy": 1.0
+  },
+  {
+    "prompt": "What is gravity in one sentence?",
+    "response": "Gravity is the fundamental force by which masses attract each other, causing objects to fall and keeping planets and stars in orbit.",
+    "keywords": [
+      "force",
+      "objects",
+      "attract"
+    ],
+    "score": 3,
+    "max_score": 3,
+    "accuracy": 1.0
+  },
+  {
+    "prompt": "What is a chanterelle in one sentence?",
+    "response": "A chanterelle is an edible wild mushroom, often golden-yellow and trumpet-shaped, prized for its fruity aroma and delicate, peppery flavor.",
+    "keywords": [
+      "mushroom",
+      "yellow",
+      "edible"
+    ],
+    "score": 3,
+    "max_score": 3,
+    "accuracy": 1.0
+  },
+  {
+    "prompt": "Define neutropenia in one sentence.",
+    "response": "Neutropenia is an abnormally low number of neutrophils in the blood, typically defined as an absolute neutrophil count (ANC) below 1,500 cells/\u00b5L.",
+    "keywords": [
+      "neutrophils",
+      "condition",
+      "low"
+    ],
+    "score": 2,
+    "max_score": 3,
+    "accuracy": 0.6666666666666666
+  }
+]

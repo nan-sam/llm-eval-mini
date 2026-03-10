@@ -1,7 +1,7 @@
 import json
 
-from prompts import prompts
-from rubric import rubrics
+from rubric_response_grader.prompts import prompts
+from rubric_response_grader.rubric import rubrics
 from shared.openai_client import call_openai
 
 

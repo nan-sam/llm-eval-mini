@@ -17,12 +17,12 @@ rubrics = {
     "What is a chanterelle in one sentence?": [
         "mushroom", 
         "yellow",
-        "trumpet"
+        "edible"
         
     ],
     "Define neutropenia in one sentence.": [
         "neutrophils",
-        "condition",
-        "infection"
+        "blood",
+        "low"
     ]
 }

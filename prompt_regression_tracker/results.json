@@ -1,0 +1,46 @@
+[
+  {
+    "question": "What is the capital of France?",
+    "expected": "Paris",
+    "prompt_v1": "Anwswer the question",
+    "prompt_v2": "Respond with only the answer",
+    "response_v1": "The capital of France is **Paris**.",
+    "response_v2": "Paris",
+    "v1_correct": true,
+    "v2_correct": true,
+    "status": "unchanged"
+  },
+  {
+    "question": "What is 7 + 5?",
+    "expected": "12",
+    "prompt_v1": "Anwswer the question",
+    "prompt_v2": "Respond with only the answer",
+    "response_v1": "7 + 5 = 12",
+    "response_v2": "12",
+    "v1_correct": true,
+    "v2_correct": true,
+    "status": "unchanged"
+  },
+  {
+    "question": "Who wrote Hamlet?",
+    "expected": "Shakespeare",
+    "prompt_v1": "Anwswer the question",
+    "prompt_v2": "Respond with only the answer",
+    "response_v1": "*Hamlet* was written by **William Shakespeare**.",
+    "response_v2": "William Shakespeare",
+    "v1_correct": true,
+    "v2_correct": true,
+    "status": "unchanged"
+  },
+  {
+    "question": "What planet is known as the Red Planet?",
+    "expected": "Mars",
+    "prompt_v1": "Anwswer the question",
+    "prompt_v2": "Respond with only the answer",
+    "response_v1": "Mars is known as the Red Planet.",
+    "response_v2": "Mars",
+    "v1_correct": true,
+    "v2_correct": true,
+    "status": "unchanged"
+  }
+]
